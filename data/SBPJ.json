@@ -1,9 +1,13 @@
 {
-  "updated_at": "2026-11-28T17:16:08.326400+00:00",
+  "updated_at": "2026-11-29T01:46:04.374288+00:00",
   "data_referencia": "2026-11-28",
   "airport_icao": "SBPJ",
   "airport_name": "Palmas",
-  "airport_info": {},
+  "airport_info": {
+    "sg_aerodromo_icao": "SBPJ",
+    "sg_aerodromo_iata": "PMW",
+    "descricao": "BRIGADEIRO LYSIAS RODRIGUES - PALMAS - TO - BRASIL"
+  },
   "source": "SIROS/ANAC",
   "source_url": "https://sas.anac.gov.br/sas/siros_api/",
   "arrivals": [
